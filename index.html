@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Élan Suites | Privacidad y Confort Premium</title>
+  
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header__container">
+      <a href="#inicio" class="header__logo">Élan Suites</a>
+      
+      <!-- Menú Desktop -->
+      <nav class="header__nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#habitaciones">Habitaciones</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      
+      <a href="https://wa.me/5491100000000?text=Hola,%20quisiera%20consultar%20disponibilidad%20y%20realizar%20una%20reserva." target="_blank" class="btn btn--outline-light">Reservar Ahora</a>
+      
+      <!-- Botón Menú Mobile -->
+      <button class="header__menu-btn" id="mobile-menu-btn" aria-label="Abrir menú">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <!-- REEMPLAZAR CON FOTO REAL: Habitación moderna, iluminación cálida, cama impecable -->
+    <div class="hero__bg" style="background-image: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="hero__overlay"></div>
+    
+    <div class="hero__content animate-on-scroll slide-up">
+      <p class="hero__eyebrow">Discreción y Elegancia</p>
+      <h1 class="hero__title">Un refugio exclusivo<br><em>pensado para vos</em></h1>
+      <p class="hero__subtitle">Experimentá el máximo confort en nuestras suites modernas, diseñadas para garantizar privacidad absoluta y momentos inolvidables.</p>
+      
+      <div class="hero__actions">
+        <a href="https://wa.me/5491100000000?text=Hola,%20quisiera%20consultar%20disponibilidad%20y%20realizar%20una%20reserva." target="_blank" class="btn btn--primary">Reservar Ahora</a>
+        <a href="#habitaciones" class="btn btn--outline-light">Ver Habitaciones</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section class="about section" id="nosotros">
+    <div class="container grid-2-cols">
+      <div class="about__text animate-on-scroll fade-in">
+        <p class="section-eyebrow">Nuestra Filosofía</p>
+        <h2 class="section-title">Privacidad garantizada en espacios impecables</h2>
+        <p>En Élan Suites entendemos que la discreción y el confort son fundamentales. Por eso, hemos diseñado cada espacio pensando en parejas que buscan escapar de la rutina en un ambiente moderno y seguro.</p>
+        <p>Contamos con ingreso privado, cocheras individuales y un estricto protocolo de limpieza para que tu única preocupación sea disfrutar el momento.</p>
+        <ul class="about__list">
+          <li>✓ Reservas rápidas y confidenciales</li>
+          <li>✓ Atención discreta las 24 horas</li>
+          <li>✓ Ambientes modernos y climatizados</li>
+        </ul>
+      </div>
+      <div class="about__image animate-on-scroll slide-up">
+        <!-- REEMPLAZAR CON FOTO REAL: Detalle elegante del interior, como una copa de vino o un sector lounge -->
+        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Detalle de habitación premium">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HABITACIONES ===== -->
+  <section class="rooms section bg-light" id="habitaciones">
+    <div class="container">
+      <div class="section-header center animate-on-scroll fade-in">
+        <p class="section-eyebrow">Nuestras Suites</p>
+        <h2 class="section-title">Diseñadas para el placer</h2>
+      </div>
+
+      <div class="rooms__grid">
+        
+        <!-- Habitación 1 -->
+        <article class="room-card animate-on-scroll slide-up">
+          <div class="room-card__img-wrap">
+            <!-- REEMPLAZAR CON FOTO REAL: Foto amplia de la suite clásica -->
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Suite Clásica">
+          </div>
+          <div class="room-card__content">
+            <h3 class="room-card__title">Suite Clásica</h3>
+            <p class="room-card__desc">Un espacio acogedor y minimalista, perfecto para una escapada rápida con todo el confort necesario.</p>
+            <div class="room-card__amenities">
+              <span>Smart TV</span> • <span>Aire Acondicionado</span> • <span>Cochera Privada</span>
+            </div>
+            <div class="room-card__footer">
+              <div class="room-card__price">
+                <span class="price-label">Desde</span>
+                <span class="price-value">$18.000 <small>/ turno</small></span>
+              </div>
+              <a href="https://wa.me/5491100000000?text=Hola,%20quisiera%20reservar%20la%20Suite%20Clásica." target="_blank" class="btn btn--outline">Reservar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Habitación 2 -->
+        <article class="room-card animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+          <div class="room-card__img-wrap">
+            <!-- REEMPLAZAR CON FOTO REAL: Foto de la suite premium/deluxe -->
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Suite Premium">
+          </div>
+          <div class="room-card__content">
+            <h3 class="room-card__title">Suite Premium</h3>
+            <p class="room-card__desc">Mayor amplitud, iluminación regulable y mobiliario de diseño para una experiencia superior.</p>
+            <div class="room-card__amenities">
+              <span>Cama King</span> • <span>Sillón Tántrico</span> • <span>Room Service</span>
+            </div>
+            <div class="room-card__footer">
+              <div class="room-card__price">
+                <span class="price-label">Desde</span>
+                <span class="price-value">$25.000 <small>/ turno</small></span>
+              </div>
+              <a href="https://wa.me/5491100000000?text=Hola,%20quisiera%20reservar%20la%20Suite%20Premium." target="_blank" class="btn btn--outline">Reservar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Habitación 3 -->
+        <article class="room-card animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+          <div class="room-card__img-wrap">
+            <!-- REEMPLAZAR CON FOTO REAL: Foto del jacuzzi o detalle romántico -->
+            <img src="img/jacuzzi.jpg" alt="Suite Jacuzzi">
+          </div>
+          <div class="room-card__content">
+            <h3 class="room-card__title">Suite Jacuzzi</h3>
+            <p class="room-card__desc">Nuestra joya. Equipada con hidromasaje de última generación para lograr la relajación absoluta.</p>
+            <div class="room-card__amenities">
+              <span>Jacuzzi Doble</span> • <span>Sales de Baño</span> • <span>Sistema de Audio</span>
+            </div>
+            <div class="room-card__footer">
+              <div class="room-card__price">
+                <span class="price-label">Desde</span>
+                <span class="price-value">$35.000 <small>/ turno</small></span>
+              </div>
+              <a href="https://wa.me/5491100000000?text=Hola,%20quisiera%20reservar%20la%20Suite%20Jacuzzi." target="_blank" class="btn btn--outline">Reservar</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS & VENTAJAS ===== -->
+  <section class="services section" id="servicios">
+    <div class="container">
+      <div class="section-header center animate-on-scroll fade-in">
+        <p class="section-eyebrow">Diferenciales</p>
+        <h2 class="section-title">Detalles que marcan la diferencia</h2>
+      </div>
+
+      <div class="services__grid">
+        <div class="feature-item animate-on-scroll slide-up">
+          <div class="feature-item__icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4 class="feature-item__title">Privacidad Total</h4>
+          <p class="feature-item__desc">Sistemas de ingreso y egreso diseñados para garantizar tu absoluta discreción.</p>
+        </div>
+
+        <div class="feature-item animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+          <div class="feature-item__icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          </div>
+          <h4 class="feature-item__title">Limpieza Garantizada</h4>
+          <p class="feature-item__desc">Protocolos de desinfección de nivel hospitalario en blancos y superficies.</p>
+        </div>
+
+        <div class="feature-item animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+          <div class="feature-item__icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          </div>
+          <h4 class="feature-item__title">Cocheras Individuales</h4>
+          <p class="feature-item__desc">Estacionamiento privado conectado directamente a tu suite con portón automático.</p>
+        </div>
+
+        <div class="feature-item animate-on-scroll slide-up" style="transition-delay: 0.3s;">
+          <div class="feature-item__icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <h4 class="feature-item__title">Atención 24 Horas</h4>
+          <p class="feature-item__desc">Room service y recepción disponibles en cualquier momento de la noche o el día.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERIA ===== -->
+  <section class="gallery section bg-light">
+    <div class="container">
+      <div class="section-header center animate-on-scroll fade-in">
+        <p class="section-eyebrow">Instalaciones</p>
+        <h2 class="section-title">Conocé nuestros espacios</h2>
+      </div>
+
+      <div class="gallery__grid">
+        <!-- REEMPLAZAR CON FOTOS REALES: Distintos ángulos, baños, camas, texturas -->
+        <div class="gallery__item animate-on-scroll fade-in">
+          <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dormitorio amplio">
+        </div>
+        <div class="gallery__item animate-on-scroll fade-in" style="transition-delay: 0.1s;">
+          <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Detalle del baño">
+        </div>
+        <div class="gallery__item gallery__item--large animate-on-scroll fade-in" style="transition-delay: 0.2s;">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Cama King Size">
+        </div>
+        <div class="gallery__item animate-on-scroll fade-in">
+          <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Iluminación ambiente">
+        </div>
+        <div class="gallery__item animate-on-scroll fade-in" style="transition-delay: 0.1s;">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Detalle amenities">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OPINIONES ===== -->
+  <section class="reviews section">
+    <div class="container">
+      <div class="section-header center animate-on-scroll fade-in">
+        <p class="section-eyebrow">Testimonios</p>
+        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      </div>
+
+      <div class="reviews__grid">
+        <div class="review-card animate-on-scroll slide-up">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"La limpieza es impecable y el lugar es sumamente silencioso. Entramos directo a la cochera y no nos cruzamos con nadie. Muy recomendable para parejas."</p>
+          <p class="review-card__author">- Cliente Verificado</p>
+        </div>
+
+        <div class="review-card animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Nos encantó la Suite Jacuzzi. La iluminación y la decoración moderna le dan un toque muy premium. La reserva por WhatsApp fue súper rápida."</p>
+          <p class="review-card__author">- Cliente Verificado</p>
+        </div>
+
+        <div class="review-card animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Excelente atención del room service, discretos y rápidos. Las sábanas y toallas olían a limpio. Se nota la categoría del lugar."</p>
+          <p class="review-card__author">- Cliente Verificado</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO & MAPA ===== -->
+  <section class="contact section bg-light" id="contacto">
+    <div class="container grid-2-cols">
+      <div class="contact__info animate-on-scroll fade-in">
+        <p class="section-eyebrow">Ubicación y Contacto</p>
+        <h2 class="section-title">Te esperamos</h2>
+        
+        <div class="contact-item">
+          <div class="contact-item__icon">📍</div>
+          <div>
+            <strong>Dirección</strong>
+            <p>Av. Principal 1234, Ciudad, Provincia.</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-item__icon">🕒</div>
+          <div>
+            <strong>Horario de Atención</strong>
+            <p>Abierto las 24 horas, los 365 días del año.</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-item__icon">📱</div>
+          <div>
+            <strong>Reservas por WhatsApp</strong>
+            <p>+54 9 11 0000-0000</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item__icon">📸</div>
+          <div>
+            <strong>Instagram</strong>
+            <p>@elansuites</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact__map animate-on-scroll slide-up">
+        <!-- REEMPLAZAR SRC POR EL EMBED DE GOOGLE MAPS REAL -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13340.596203534882!2d-66.347585!3d-33.294576!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDE3JzQwLjUiUyA2NsKwMjAnNTEuMyJX!5e0!3m2!1ses!2sar!4v1620000000000!5m2!1ses!2sar" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <h3>Élan Suites</h3>
+        <p>Confort y discreción premium.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#inicio">Inicio</a>
+        <a href="#habitaciones">Habitaciones</a>
+        <a href="#contacto">Ubicación</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Élan Suites. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ===== BOTÓN WHATSAPP FLOTANTE ===== -->
+  <a href="https://wa.me/5491100000000?text=Hola,%20quisiera%20consultar%20disponibilidad%20y%20realizar%20una%20reserva." class="fab-whatsapp" target="_blank" aria-label="Contactar por WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.116 1.527 5.845L0 24l6.335-1.507A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.374l-.36-.214-3.727.977.995-3.635-.235-.374A9.818 9.818 0 112 12 9.818 9.818 0 0121.818 12 9.818 9.818 0 0112 21.818z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
